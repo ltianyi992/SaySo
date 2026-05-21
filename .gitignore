@@ -1,0 +1,20 @@
+.DS_Store
+.build/
+dist/
+
+# Local signing material. Never commit private keys, certificates, or passwords.
+build/signing/
+
+# Local app installs or packaged bundles.
+*.app
+*.dmg
+*.zip
+
+# Xcode and SwiftPM local state.
+*.xcuserdata/
+DerivedData/
+Package.resolved
+
+# Local environment files.
+.env
+.env.*
